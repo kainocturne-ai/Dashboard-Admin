@@ -1,0 +1,5 @@
+{
+  "name": "Unlimited Platform",
+  "description": "A comprehensive dashboard for managing customers, payments, and services for an 'Unlimited' platform. It features Bitcoin payment integration with Blue Wallet, automated customer onboarding, and dynamic resource allocation based on subscription plans.",
+  "requestFramePermissions": []
+}
